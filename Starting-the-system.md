@@ -15,5 +15,5 @@ By starting the system from the REPL we can interact with the system with Clojur
 
 **Source release (Gorilla-REPL)**:
 By using Gorilla-REPL it is possible to work with the system in a notebook-style interface.
-This is very convenient for testing, writing and keeping system analysis code such as for concept priority plots.
+This is very convenient for writing system analysis code, and also allows creating plots like we use to track concept priority over time.
 *TODO FINISH SECTION*
