@@ -13,3 +13,7 @@ By starting the system from the REPL we can interact with the system with Clojur
 2. enter (load-file "src/gui/lense.clj")
 3. enter (gui.lense/-main)
 
+**Source release (Gorilla-REPL)**:
+By using Gorilla-REPL it is possible to work with the system in a notebook-style interface.
+This is very convenient for testing, writing and keeping system analysis code such as for concept priority plots.
+*TODO FINISH SECTION*
