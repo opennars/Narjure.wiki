@@ -1,5 +1,6 @@
 Assuming the system was downloaded from http://opennars.github.io/opennars/
 the 
+
 **Binary release** can be started by extracting it and then executing either
 startscript.bat (Windows) or startscript.sh (Linux/Mac)
 
