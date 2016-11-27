@@ -6,7 +6,7 @@ nars-input-narsese allows entering a Narsese statement into the system as input 
 More about the Narsese format can be read here:
 https://github.com/opennars/opennars/wiki/Input-Output-Format
 
-** 2. Operator Registration: **
+**2. Operator Registration:**
 
 nars-register-operation allows to register a Clojure function which can be used by the system by calling an operation. Example:
 `(nars-register-operation 'op_up (fn [args operationgoal]
@@ -24,7 +24,7 @@ Additionally operators can depend on args, these are of the form
 Also there are abbrevations for operations that do not depend on arguments, allowing the system to have a simpler representation of the operation-goal. If the operator name starts with self_ such as self_op_up then it can be called directly by the goal self_op_up! This is basically just an abbrevation of <(*,{SELF}) --> ^op_up>. the system can deal with more effectively since it is structurally simpler.
 
 
-** 2. Answer Handler **
+**2. Answer Handler**
 
 Some applications may communicate with NARS through Narsese and ask questions to the system.
 In order to programmatically react to answers the system gives, there is a function called
