@@ -1,4 +1,4 @@
-There are three central functions for interacting with OpenNARS v2.x.y:
+There are three central functions for interacting with OpenNARS v2.x.y defined in the narjure.sensorimotor namespace:
 
 **1. Narsese Input**
 
