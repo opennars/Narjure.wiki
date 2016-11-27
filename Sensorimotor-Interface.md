@@ -1,4 +1,4 @@
-There are three central functions for interacting with OpenNARS v2:
+There are three central functions for interacting with OpenNARS v2.x.y:
 
 **1. Narsese Input**
 
