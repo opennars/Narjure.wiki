@@ -9,10 +9,10 @@ https://github.com/opennars/opennars/wiki/Input-Output-Format
 **2. Operator Registration:**
 
 nars-register-operation allows to register a Clojure function which can be used by the system by calling an operation. Example:
-```(nars-register-operation 'op_up (fn [args operationgoal]
+``(nars-register-operation 'op_up (fn [args operationgoal]
                                     (do
                                       (reset! direction 1)
-                                      true))```
+                                      true))``
 
 Feedback: The last line indicates success, some operators might not work in all circumstances and the system will take this information into account.
 
