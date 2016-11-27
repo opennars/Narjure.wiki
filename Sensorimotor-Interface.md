@@ -1,6 +1,6 @@
 There are three central functions for interacting with OpenNARS v2:
 
-** 1. Narsese Input **
+**1. Narsese Input**
 
 nars-input-narsese allows entering a Narsese statement into the system as input task.
 More about the Narsese format can be read here:
