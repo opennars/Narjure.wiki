@@ -21,7 +21,7 @@ Call: In order to call this operation, the system has to derive the operation go
 Additionally operators can depend on args, these are of the form 
 `'[* arg1 arg2 ...]`
 
-Also there are abbrevations for operations that do not depend on arguments, allowing the system to have a simpler representation of the operation-goal. If the operator name starts with self_ such as self_op_up then it can be called directly by the goal `self_op_up!` This is basically just an abbrevation of `<(*,{SELF}) --> ^op_up>!` the system can deal with more effectively since it is structurally simpler.
+Also there are abbrevations for operations that do not depend on arguments, allowing the system to have a simpler representation of the operation-goal. If the operator name starts with `self_` such as `self_op_up` then it can be called directly by the goal `self_op_up!` This is basically just an abbrevation of `<(*,{SELF}) --> ^op_up>!` the system can deal with more effectively since it is structurally simpler.
 
 
 **2. Answer Handler**
